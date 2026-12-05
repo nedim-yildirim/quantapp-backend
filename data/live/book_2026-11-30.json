@@ -1,0 +1,307 @@
+{
+ "as_of": "2026-11-30",
+ "published_at": "2026-12-05T17:47:53.843102+00:00",
+ "weighting": "equal",
+ "book": [
+  {
+   "ticker": "DELL",
+   "sector": "Information Technology",
+   "score": 1.0
+  },
+  {
+   "ticker": "FTNT",
+   "sector": "Information Technology",
+   "score": 0.9979
+  },
+  {
+   "ticker": "HUM",
+   "sector": "Health Care",
+   "score": 0.9959
+  },
+  {
+   "ticker": "MRNA",
+   "sector": "Health Care",
+   "score": 0.9938
+  },
+  {
+   "ticker": "MRVL",
+   "sector": "Information Technology",
+   "score": 0.9917
+  },
+  {
+   "ticker": "MU",
+   "sector": "Information Technology",
+   "score": 0.9896
+  },
+  {
+   "ticker": "WDC",
+   "sector": "Information Technology",
+   "score": 0.9876
+  },
+  {
+   "ticker": "INTC",
+   "sector": "Information Technology",
+   "score": 0.9855
+  },
+  {
+   "ticker": "AMD",
+   "sector": "Information Technology",
+   "score": 0.9834
+  },
+  {
+   "ticker": "HPE",
+   "sector": "Information Technology",
+   "score": 0.9814
+  },
+  {
+   "ticker": "DDOG",
+   "sector": "Information Technology",
+   "score": 0.9793
+  },
+  {
+   "ticker": "STX",
+   "sector": "Information Technology",
+   "score": 0.9772
+  },
+  {
+   "ticker": "FMC",
+   "sector": "Materials",
+   "score": 0.9752
+  },
+  {
+   "ticker": "DVA",
+   "sector": "Health Care",
+   "score": 0.9731
+  },
+  {
+   "ticker": "CRWD",
+   "sector": "Information Technology",
+   "score": 0.971
+  },
+  {
+   "ticker": "CNC",
+   "sector": "Health Care",
+   "score": 0.9689
+  },
+  {
+   "ticker": "AMAT",
+   "sector": "Information Technology",
+   "score": 0.9669
+  },
+  {
+   "ticker": "XRAY",
+   "sector": "Health Care",
+   "score": 0.9648
+  },
+  {
+   "ticker": "LRCX",
+   "sector": "Information Technology",
+   "score": 0.9627
+  },
+  {
+   "ticker": "PANW",
+   "sector": "Information Technology",
+   "score": 0.9607
+  },
+  {
+   "ticker": "CRL",
+   "sector": "Health Care",
+   "score": 0.9586
+  },
+  {
+   "ticker": "KMX",
+   "sector": "Consumer Discretionary",
+   "score": 0.9565
+  },
+  {
+   "ticker": "VEEV",
+   "sector": "Information Technology",
+   "score": 0.9545
+  },
+  {
+   "ticker": "ARE",
+   "sector": "Real Estate",
+   "score": 0.9524
+  },
+  {
+   "ticker": "ALB",
+   "sector": "Materials",
+   "score": 0.9503
+  },
+  {
+   "ticker": "QCOM",
+   "sector": "Information Technology",
+   "score": 0.9482
+  },
+  {
+   "ticker": "APA",
+   "sector": "Energy",
+   "score": 0.9462
+  },
+  {
+   "ticker": "RVTY",
+   "sector": "Health Care",
+   "score": 0.9441
+  },
+  {
+   "ticker": "ACN",
+   "sector": "Information Technology",
+   "score": 0.942
+  },
+  {
+   "ticker": "VRT",
+   "sector": "Information Technology",
+   "score": 0.94
+  },
+  {
+   "ticker": "AAL",
+   "sector": "Industrials",
+   "score": 0.9379
+  },
+  {
+   "ticker": "FLEX",
+   "sector": "Information Technology",
+   "score": 0.9358
+  },
+  {
+   "ticker": "NWL",
+   "sector": "Consumer Discretionary",
+   "score": 0.9337
+  },
+  {
+   "ticker": "BEN",
+   "sector": "Financials",
+   "score": 0.9317
+  },
+  {
+   "ticker": "MPC",
+   "sector": "Energy",
+   "score": 0.9296
+  },
+  {
+   "ticker": "MOH",
+   "sector": "Health Care",
+   "score": 0.9275
+  },
+  {
+   "ticker": "GLW",
+   "sector": "Information Technology",
+   "score": 0.9255
+  },
+  {
+   "ticker": "DAL",
+   "sector": "Industrials",
+   "score": 0.9234
+  },
+  {
+   "ticker": "GNRC",
+   "sector": "Industrials",
+   "score": 0.9193
+  },
+  {
+   "ticker": "ALK",
+   "sector": "Industrials",
+   "score": 0.9151
+  },
+  {
+   "ticker": "ILMN",
+   "sector": "Health Care",
+   "score": 0.911
+  },
+  {
+   "ticker": "FIS",
+   "sector": "Financials",
+   "score": 0.9089
+  },
+  {
+   "ticker": "IQV",
+   "sector": "Health Care",
+   "score": 0.9027
+  },
+  {
+   "ticker": "SW",
+   "sector": "Materials",
+   "score": 0.9006
+  },
+  {
+   "ticker": "NFLX",
+   "sector": "Communication Services",
+   "score": 0.8986
+  },
+  {
+   "ticker": "UAL",
+   "sector": "Industrials",
+   "score": 0.8965
+  },
+  {
+   "ticker": "NVR",
+   "sector": "Consumer Discretionary",
+   "score": 0.8923
+  },
+  {
+   "ticker": "IP",
+   "sector": "Materials",
+   "score": 0.8903
+  },
+  {
+   "ticker": "PSX",
+   "sector": "Energy",
+   "score": 0.8882
+  },
+  {
+   "ticker": "LKQ",
+   "sector": "Consumer Discretionary",
+   "score": 0.8861
+  },
+  {
+   "ticker": "VLO",
+   "sector": "Energy",
+   "score": 0.8841
+  },
+  {
+   "ticker": "F",
+   "sector": "Consumer Discretionary",
+   "score": 0.882
+  },
+  {
+   "ticker": "UNH",
+   "sector": "Health Care",
+   "score": 0.8799
+  },
+  {
+   "ticker": "IBKR",
+   "sector": "Financials",
+   "score": 0.8737
+  },
+  {
+   "ticker": "BLDR",
+   "sector": "Industrials",
+   "score": 0.8696
+  },
+  {
+   "ticker": "IRM",
+   "sector": "Real Estate",
+   "score": 0.8654
+  },
+  {
+   "ticker": "MOS",
+   "sector": "Materials",
+   "score": 0.8634
+  },
+  {
+   "ticker": "APTV",
+   "sector": "Consumer Discretionary",
+   "score": 0.8571
+  },
+  {
+   "ticker": "DASH",
+   "sector": "Consumer Discretionary",
+   "score": 0.853
+  },
+  {
+   "ticker": "NUE",
+   "sector": "Materials",
+   "score": 0.8509
+  }
+ ]
+}
